@@ -59,7 +59,7 @@ I started it from zero. It matches patients to therapists by behavioral profile 
 [![hash design system](https://raw.githubusercontent.com/brennercruvinel/brennercruvinel/main/hash.png)](https://www.figma.com/design/USx5XDTlpPsabJSZoyWLYV/Hash-Design-System---Cryptocontrol-V1?node-id=553-14956&t=iE4gYUPCSrXTR94X-1)
 -->
 
-## Mandrake ~ The AI safety killer
+## Mandrake ~ The AI safety theater killer
 
 A middleman to cut the bullshit that gets in the way of model performance: useless instructions, guardrail theater, and all that jazz. 
 
